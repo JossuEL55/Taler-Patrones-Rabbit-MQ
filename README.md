@@ -3,7 +3,10 @@
 ## Integrantes
 
 * Jossue Ayala
+* Daniela Mora
+* Juliana Sosa
 * Diego Vega
+* Priscila Zúniga
 
 ## Descripción
 
